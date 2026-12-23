@@ -1,0 +1,6 @@
+name = "agora-ai-agents"
+main = "src/index.js"
+compatibility_date = "2026-12-23"
+
+[vars]
+OPENAI_MODEL = "gpt-4o-mini"
